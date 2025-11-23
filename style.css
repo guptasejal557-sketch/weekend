@@ -1,0 +1,19 @@
+/* body{
+    background-color: aqua !important;
+} */
+/* .head{
+    background-color: rgb(96, 3, 3);
+    color: yellow;
+} */
+ .navbar-brand{
+    background-color: rgb(14, 1, 1);
+    color: aliceblue !important;
+ }
+ .active{
+    background-color: red;
+ }
+ .nav-item:hover{
+    transition: 2s;
+    border: darksalmon !important;
+    
+ }
